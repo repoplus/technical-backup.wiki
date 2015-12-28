@@ -1,1 +1,1 @@
-Welcome to the technical-backup-sharing wiki!
+我的维基百科、会将一些平时遇到的问题、不管是解决的、还是是未解决的、都会记录在此、如果解决了、会第一时间分享！
