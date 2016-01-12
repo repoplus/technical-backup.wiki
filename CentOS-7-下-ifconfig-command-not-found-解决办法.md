@@ -1,41 +1,25 @@
-今天尝鲜用VMWare安装了CentOS7，选择了最小安装包模式，安装完毕之后想查看一下本机的ip地址，发现报错
+出现问题：
 
-?
-1
-# ifcon
-?
-1
--bash: ifconfig: command not found
-谷歌了一下，整理了一下解决思路
+```-bash: ifconfig: command not found```
 
- 查看ifconfig命令是否存在
+大概上网看了一下、出现这种问题可能有两种情况！
 
- 查看 /sbin/ifconfig是否存在
+* 没有配置环境变量
+* ifconfig不存在
 
+好了、那就按照这个思路来看
 
-如果ifconfig命令存在，查看环境变量设置    
+## 查看ifconfig是否存在
 
-?
-1
-#echo $PATH
-       如果环境变量中没有包含ifconfig命令的路径
+查看 /sbin/ifconfig是否存在
 
-        临时修改环境变量：在shell中输入       
+1：如果ifconfig命令存在，查看环境变量设置、输入```#echo $PATH```查看。如果环境变量中没有包含ifconfig命令的路径、临时修改环境变量：在shell中输入```$export PATH = $PATH:/sbin```、然后再输入ifconfig命令即可，但是这只是临时更改了shell中的PATH，如果关闭shell，则修改消失，下次还需要重复如上操作。永久修改PATH变量使之包含/sbin路径：打开/etc/profile文件，在其中输入export PATH=$PATH:/sbin，保存并重启即可，这样一来，PATH路径永久修改成功，以后任何时候只输入ifconfig命令即可
 
-?
-1
-$export PATH = $PATH:/sbin
-       然后再输入ifconfig命令即可，但是这只是临时更改了shell中的PATH，如果关闭shell，则修改消失，下次还需要重复如上操作
+## 如果ifconfig不存在
 
-        永久修改PATH变量使之包含/sbin路径：
+如果ifconfig命令不存在、执行如下命令
 
-        打开/etc/profile文件，在其中输入export PATH=$PATH:/sbin，保存并重启即可，这样一来，PATH路径永久修改成功，以后任何时候只输入ifconfig命令即可
-
-  3. 如果ifconfig命令不存在
-
-?
-1
+```
 yum upgrade
-?
-1
 yum install net-tools
+```
