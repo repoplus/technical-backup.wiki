@@ -1,1 +1,1 @@
-https://www.linode.com/docs/databases/mysql/how-to-install-mysql-on-centos-7
+[https://www.linode.com/docs/databases/mysql/how-to-install-mysql-on-centos-7](https://www.linode.com/docs/databases/mysql/how-to-install-mysql-on-centos-7)
