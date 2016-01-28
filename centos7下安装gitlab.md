@@ -1,0 +1,1 @@
+https://github.com/gitlabhq/gitlab-recipes/tree/master/install/centos
