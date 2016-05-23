@@ -31,3 +31,5 @@ http://server_domain_name_or_IP/
 ```
 
 ##### You will see the default CentOS 7 Nginx web page, which is there for informational and testing purposes. It should look something like this:
+
+![success](http://7xss6i.com1.z0.glb.clouddn.com/nginx_default.png)
