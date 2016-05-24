@@ -1,0 +1,1 @@
+http://www.jeramysingleton.com/install-centos-7-minimal-in-virtualbox/
